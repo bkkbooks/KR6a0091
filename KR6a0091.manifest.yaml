@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6a0091/v1
 canonical_location: https://kanripo.org/bkk/KR6a0091/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 婆羅門子命終愛念不離經
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6a0091_000.yaml, hash: 'sha256:019737ddeda99e36e986e8dd1cc4b3c80ba322cced28aab58509aa5cbf26cfdc'}
-  - {seq: 1, filename: KR6a0091_001.yaml, hash: 'sha256:c27d7ebc8f35c4143f21231e551062f1535a538a0f190e64bcc0fef4a9f7e380'}
+  - {seq: 1, filename: KR6a0091_001.yaml, hash: 'sha256:4f82eed3e9ba11a9bb2a1bd33ad1e193999027558cd4911256d75fc06dc699bb'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6a0091_000.markers.yaml, hash: 'sha256:08cad9fc847042707b954ffee7309e68e934ca88b1964f07875f896bbfeeab45'}
-  - {seq: 1, role: markers, filename: assets/KR6a0091_001.markers.yaml, hash: 'sha256:93178c5ee53a7464e3e3ecd209d8b70ff06e3e55ccd8612ea7b23337e9d85481'}
+  - {seq: 1, role: markers, filename: assets/KR6a0091_001.markers.yaml, hash: 'sha256:0800211fb3a9d3eeda518053030abc00e3346f21ad4d28f4fd56eeec083d6a05'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,4 +46,7 @@ table_of_contents:
   label: 佛說婆羅門子命終愛念不離經
   type: juan
   level: 1
-hash: sha256:666cc8016f6988ae56edc5d771549b98cd0195ae20a326b82c613a524fd86119
+hash: sha256:20887ccd8ae0b01b06c780a10f5820e5c6fa815f8838df27cd1a3cb3683ad43f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
