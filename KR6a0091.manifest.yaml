@@ -33,7 +33,7 @@ assets:
   - {seq: 0, filename: KR6a0091_000.yaml, hash: 'sha256:019737ddeda99e36e986e8dd1cc4b3c80ba322cced28aab58509aa5cbf26cfdc'}
   - {seq: 1, filename: KR6a0091_001.yaml, hash: 'sha256:4f82eed3e9ba11a9bb2a1bd33ad1e193999027558cd4911256d75fc06dc699bb'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6a0091_000.markers.yaml, hash: 'sha256:08cad9fc847042707b954ffee7309e68e934ca88b1964f07875f896bbfeeab45'}
+  - {seq: 0, role: markers, filename: assets/KR6a0091_000.markers.yaml, hash: 'sha256:ddcbfaa036afa0c5db2d7712a055dbb850cfa4aeafca89233d74c0b18cdf73dd'}
   - {seq: 1, role: markers, filename: assets/KR6a0091_001.markers.yaml, hash: 'sha256:0800211fb3a9d3eeda518053030abc00e3346f21ad4d28f4fd56eeec083d6a05'}
 table_of_contents:
 - ref:
@@ -46,7 +46,7 @@ table_of_contents:
   label: 佛說婆羅門子命終愛念不離經
   type: juan
   level: 1
-hash: sha256:20887ccd8ae0b01b06c780a10f5820e5c6fa815f8838df27cd1a3cb3683ad43f
+hash: sha256:3ae6ee97f72eec74d9585c6a66a02b9122c084976e4de6295b39c8f9c852c1c9
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

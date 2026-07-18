@@ -38,6 +38,7 @@ markers:
   - {type: punctuation, offset: 0, content: ']', id: KR6a0091_T_000-bkkpn30}
   - {type: line-break, offset: 0, content: '', id: KR6a0091_T_000-0915a04, ed: T, 'n': 0915a04}
   - {type: variant, offset: 0, length: 0, content: 125(13.3)《昭和法寶總目錄》第1冊第165頁中欄, 大: 119(13.5)}
+  - {type: voice, offset: 0, length: 0, name: note, id: n1}
   body: []
   back: []
-hash: sha256:ca5756a716114c9f9bd4debaa1decf7ba5ba663466c7937204aa38003c3123fa
+hash: sha256:fa7838435968e75931e15b4e0cddaa78cb4eca2d4e911bbdefb9a74b2adcb038
